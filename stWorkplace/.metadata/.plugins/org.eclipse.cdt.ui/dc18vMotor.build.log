@@ -1,0 +1,10 @@
+14:11:21 **** Incremental Build of configuration Debug for project dc18vMotor ****
+make -j8 all 
+arm-none-eabi-size  dc18vMotor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15620	     96	   2216	  17932	   460c	dc18vMotor.elf
+Finished building: default.size.stdout
+ 
+
+14:11:21 Build Finished. 0 errors, 0 warnings. (took 204ms)
+

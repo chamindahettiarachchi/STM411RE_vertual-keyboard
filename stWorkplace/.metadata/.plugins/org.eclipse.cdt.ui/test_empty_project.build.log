@@ -1,0 +1,12 @@
+14:11:22 **** Incremental Build of configuration Debug for project test_empty_project ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DSTM32G030F6Px -DSTM32 -DSTM32G0 -c -I../Inc -I"D:/work_place_st/stWorkplace/test_empty_project/CMSIS" -I"D:/work_place_st/stWorkplace/test_empty_project/BSP" -I"D:/work_place_st/stWorkplace/test_empty_project/STM32G0xx_HAL_Driver" -I"D:/work_place_st/stWorkplace/test_empty_project/CMSIS/Device/ST/STM32G0xx" -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Src/main.o"
+../Src/main.c:2:10: fatal error: stm32g0xx.h: No such file or directory
+    2 | #include "stm32g0xx.h"
+      |          ^~~~~~~~~~~~~
+compilation terminated.
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+14:11:23 Build Failed. 2 errors, 0 warnings. (took 203ms)
+

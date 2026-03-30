@@ -1,0 +1,9 @@
+../Core/Src/main.c:72:6:pwmv	1
+../Core/Src/main.c:76:6:Delay_us	2
+../Core/Src/main.c:89:5:main	6
+../Core/Src/main.c:163:6:SystemClock_Config	4
+../Core/Src/main.c:209:13:MX_TIM3_Init	4
+../Core/Src/main.c:258:13:MX_USART1_UART_Init	2
+../Core/Src/main.c:293:13:MX_GPIO_Init	1
+../Core/Src/main.c:336:6:HAL_GPIO_EXTI_Callback	1
+../Core/Src/main.c:349:6:Error_Handler	1

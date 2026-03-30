@@ -1,0 +1,9 @@
+../Core/Src/usb_hid_keys.c:21:6:macro_for_block	8	static
+../Core/Src/usb_hid_keys.c:43:6:macro_while_block	8	static
+../Core/Src/usb_hid_keys.c:63:6:macro_if_block	8	static
+../Core/Src/usb_hid_keys.c:77:6:macro_else_block	8	static
+../Core/Src/usb_hid_keys.c:93:6:macro_else_if_block	8	static
+../Core/Src/usb_hid_keys.c:116:6:send_key_mod	16	static
+../Core/Src/usb_hid_keys.c:151:6:send_key	16	static
+../Core/Src/usb_hid_keys.c:186:6:print_the_word	16	static
+../Core/Src/usb_hid_keys.c:197:6:print_char	16	static

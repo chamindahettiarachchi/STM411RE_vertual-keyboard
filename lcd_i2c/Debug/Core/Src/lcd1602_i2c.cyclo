@@ -1,0 +1,9 @@
+../Core/Src/lcd1602_i2c.c:13:13:LCD_Write	1
+../Core/Src/lcd1602_i2c.c:19:13:LCD_Enable	1
+../Core/Src/lcd1602_i2c.c:28:13:LCD_Send4Bits	1
+../Core/Src/lcd1602_i2c.c:35:6:LCD_SendCmd	1
+../Core/Src/lcd1602_i2c.c:45:6:LCD_SendData	1
+../Core/Src/lcd1602_i2c.c:55:6:LCD_Init	1
+../Core/Src/lcd1602_i2c.c:77:6:LCD_Clear	1
+../Core/Src/lcd1602_i2c.c:84:6:LCD_SetCursor	2
+../Core/Src/lcd1602_i2c.c:91:6:LCD_Print	2

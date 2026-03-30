@@ -1,0 +1,50 @@
+2026-03-17 08:25:30,195 [INFO] Activator:176 - 
+
+
+2026-03-17 08:25:30,237 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 08:25:44,301 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 08:56:50,135 [INFO] Activator:176 - 
+
+
+2026-03-17 08:56:50,144 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 08:57:02,749 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 09:00:17,867 [INFO] Activator:176 - 
+
+
+2026-03-17 09:00:17,873 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 09:00:28,821 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 09:05:08,616 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Artifact repository out of sync. Overwriting C:\ST\STM32CubeIDE_2.0.0\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.ide_2.7.101.202603101443
+2026-03-17 10:21:14,902 [INFO] Activator:176 - 
+
+
+2026-03-17 10:21:14,906 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 10:21:20,244 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 10:21:20,654 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 10:21:20,655 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 10:21:20,655 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 10:27:26,673 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 10:27:26,674 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 10:27:26,674 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 12:33:43,435 [INFO] Activator:176 - 
+
+
+2026-03-17 12:33:43,439 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 12:33:47,836 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 12:33:48,194 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 12:33:48,194 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 12:33:48,196 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-03-17 20:48:10,709 [INFO] Activator:176 - 
+
+
+2026-03-17 20:48:10,715 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 20:48:23,331 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 21:48:10,083 [INFO] Activator:176 - 
+
+
+2026-03-17 21:48:10,092 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 21:48:25,114 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-03-17 22:06:45,691 [INFO] Activator:176 - 
+
+
+2026-03-17 22:06:45,700 [INFO] Activator:177 - !SESSION log4j initialized
+2026-03-17 22:07:07,283 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 

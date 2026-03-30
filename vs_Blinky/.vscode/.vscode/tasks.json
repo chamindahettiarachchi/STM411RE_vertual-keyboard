@@ -1,0 +1,23 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Flash STM32 (vs_Blinky)",
+      "type": "shell",
+      "command": "cmd",
+      "args": [
+        "/c",
+        "cmake --build build/Release && \"D:/st-prog/bin/STM32_Programmer_CLI.exe\" -c port=SWD -w build/Release/vs_Blinky.elf -v -rst"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

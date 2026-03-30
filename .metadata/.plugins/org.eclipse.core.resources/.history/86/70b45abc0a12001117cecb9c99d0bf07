@@ -1,0 +1,46 @@
+#include "App/rtc_ui.h"
+
+static RTC_HandleTypeDef *s_hrtc = NULL;
+
+static SystemMode_t sysMode = MODE_NORMAL;
+static RTC_Field_t  editField = FIELD_HOUR;
+
+static RTC_TimeTypeDef gTime;
+static RTC_DateTypeDef gDate;
+
+static uint8_t blinkVisible = 1;
+
+void RTC_UI_Init(RTC_HandleTypeDef *hrtc)
+{
+    s_hrtc = hrtc;
+
+    HAL_RTC_GetTime(s_hrtc, &gTime, RTC_FORMAT_BIN);
+    HAL_RTC_GetDate(s_hrtc, &gDate, RTC_FORMAT_BIN);
+}
+
+void RTC_UI_Task(void)
+{
+    HAL_RTC_GetTime(s_hrtc, &gTime, RTC_FORMAT_BIN);
+    HAL_RTC_GetDate(s_hrtc, &gDate, RTC_FORMAT_BIN);
+}
+
+SystemMode_t RTC_UI_Mode(void)
+{
+    return sysMode;
+}
+
+RTC_Field_t RTC_UI_Field(void)
+{
+    return editField;
+}
+
+uint8_t RTC_UI_BlinkVisible(void)
+{
+    return blinkVisible;
+}
+
+void RTC_UI_GetView(RTC_TimeTypeDef *t, RTC_DateTypeDef *d)
+{
+    *t = gTime;
+    *d = gDate;
+}

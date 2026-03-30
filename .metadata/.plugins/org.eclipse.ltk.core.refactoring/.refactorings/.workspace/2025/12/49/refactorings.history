@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;one_shot&apos; to &apos;one_shot100%&apos;" description="Rename resource &apos;one_shot&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/one_shot" name="one_shot100%" stamp="1764858178830" updateReferences="true"/>
+</session>

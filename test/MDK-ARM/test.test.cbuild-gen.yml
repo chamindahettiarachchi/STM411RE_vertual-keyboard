@@ -1,0 +1,68 @@
+build-gen:
+  board: 
+  compiler: AC6
+  device: STM32F411RETx
+  generated-by: uVision version 5.43.1.0
+  processor:
+    core: Cortex-M4
+    dsp: off
+    endian: little
+    fpu: sp
+    trustzone: non-secure
+  add-path:
+    - D:/work_place_st/test/Core/Inc
+    - D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Inc
+    - D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy
+    - D:/work_place_st/test/Drivers/CMSIS/Device/ST/STM32F4xx/Include
+    - D:/work_place_st/test/Drivers/CMSIS/Include
+  components:
+    - component: ARM::CMSIS:CORE@6.1.1
+      from-pack: ARM::CMSIS@6.2.0
+  apis: 
+  groups:
+    - group: Application/MDK-ARM
+      files:
+        - file: D:/work_place_st/test/MDK-ARM/startup_stm32f411xe.s
+          category: sourceAsm
+    - group: Application/User/Core
+      files:
+        - file: D:/work_place_st/test/Core/Src/main.c
+          category: sourceC
+        - file: D:/work_place_st/test/Core/Src/stm32f4xx_it.c
+          category: sourceC
+        - file: D:/work_place_st/test/Core/Src/stm32f4xx_hal_msp.c
+          category: sourceC
+    - group: Drivers/STM32F4xx_HAL_Driver
+      files:
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c
+          category: sourceC
+        - file: D:/work_place_st/test/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c
+          category: sourceC
+    - group: Drivers/CMSIS
+      files:
+        - file: D:/work_place_st/test/Core/Src/system_stm32f4xx.c
+          category: sourceC

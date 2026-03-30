@@ -1,0 +1,10 @@
+13:07:24 **** Build of configuration Debug for project stm32l011d4p6-test-blink ****
+make -j8 all 
+arm-none-eabi-size  stm32l011d4p6-test-blink.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5412	     12	   1572	   6996	   1b54	stm32l011d4p6-test-blink.elf
+Finished building: default.size.stdout
+ 
+
+13:07:24 Build Finished. 0 errors, 0 warnings. (took 521ms)
+

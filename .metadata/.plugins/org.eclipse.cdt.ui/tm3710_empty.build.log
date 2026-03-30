@@ -1,0 +1,185 @@
+20:57:03 **** Incremental Build of configuration Debug for project tm3710_empty ****
+make -j8 all 
+arm-none-eabi-gcc "../Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DNUCLEO_F411RE -DSTM32 -DSTM32F4 -DSTM32F411RETx -c -I../Inc -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Src/main.d" -MT"Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Src/main.o"
+../Src/main.c:22:4: warning: #warning "FPU is not initialized, but the project is compiling for an FPU. Please initialize the FPU before use." [-Wcpp]
+   22 |   #warning "FPU is not initialized, but the project is compiling for an FPU. Please initialize the FPU before use."
+      |    ^~~~~~~
+../Src/main.c: In function 'tm_delay':
+../Src/main.c:38:41: warning: implicit declaration of function '__NOP' [-Wimplicit-function-declaration]
+   38 |   for (volatile int i = 0; i < 80; i++) __NOP();
+      |                                         ^~~~~
+../Src/main.c: In function 'DIO_OutputOD':
+../Src/main.c:43:3: error: unknown type name 'GPIO_InitTypeDef'
+   43 |   GPIO_InitTypeDef GPIO_InitStruct = {0};
+      |   ^~~~~~~~~~~~~~~~
+../Src/main.c:44:18: error: request for member 'Pin' in something not a structure or union
+   44 |   GPIO_InitStruct.Pin = TM_DIO_PIN;
+      |                  ^
+../Src/main.c:31:23: error: 'GPIO_PIN_6' undeclared (first use in this function)
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:44:25: note: in expansion of macro 'TM_DIO_PIN'
+   44 |   GPIO_InitStruct.Pin = TM_DIO_PIN;
+      |                         ^~~~~~~~~~
+../Src/main.c:31:23: note: each undeclared identifier is reported only once for each function it appears in
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:44:25: note: in expansion of macro 'TM_DIO_PIN'
+   44 |   GPIO_InitStruct.Pin = TM_DIO_PIN;
+      |                         ^~~~~~~~~~
+../Src/main.c:45:18: error: request for member 'Mode' in something not a structure or union
+   45 |   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_OD;   // open-drain
+      |                  ^
+../Src/main.c:45:26: error: 'GPIO_MODE_OUTPUT_OD' undeclared (first use in this function)
+   45 |   GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_OD;   // open-drain
+      |                          ^~~~~~~~~~~~~~~~~~~
+../Src/main.c:46:18: error: request for member 'Pull' in something not a structure or union
+   46 |   GPIO_InitStruct.Pull = GPIO_PULLUP;           // helps if module pullup is weak/missing
+      |                  ^
+../Src/main.c:46:26: error: 'GPIO_PULLUP' undeclared (first use in this function)
+   46 |   GPIO_InitStruct.Pull = GPIO_PULLUP;           // helps if module pullup is weak/missing
+      |                          ^~~~~~~~~~~
+../Src/main.c:47:18: error: request for member 'Speed' in something not a structure or union
+   47 |   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+      |                  ^
+../Src/main.c:47:27: error: 'GPIO_SPEED_FREQ_LOW' undeclared (first use in this function)
+   47 |   GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
+      |                           ^~~~~~~~~~~~~~~~~~~
+../Src/main.c:48:3: warning: implicit declaration of function 'HAL_GPIO_Init' [-Wimplicit-function-declaration]
+   48 |   HAL_GPIO_Init(TM_DIO_PORT, &GPIO_InitStruct);
+      |   ^~~~~~~~~~~~~
+../Src/main.c:30:23: error: 'GPIOA' undeclared (first use in this function)
+   30 | #define TM_DIO_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:48:17: note: in expansion of macro 'TM_DIO_PORT'
+   48 |   HAL_GPIO_Init(TM_DIO_PORT, &GPIO_InitStruct);
+      |                 ^~~~~~~~~~~
+../Src/main.c: In function 'DIO_InputPullup':
+../Src/main.c:53:3: error: unknown type name 'GPIO_InitTypeDef'
+   53 |   GPIO_InitTypeDef GPIO_InitStruct = {0};
+      |   ^~~~~~~~~~~~~~~~
+../Src/main.c:54:18: error: request for member 'Pin' in something not a structure or union
+   54 |   GPIO_InitStruct.Pin = TM_DIO_PIN;
+      |                  ^
+../Src/main.c:31:23: error: 'GPIO_PIN_6' undeclared (first use in this function)
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:54:25: note: in expansion of macro 'TM_DIO_PIN'
+   54 |   GPIO_InitStruct.Pin = TM_DIO_PIN;
+      |                         ^~~~~~~~~~
+../Src/main.c:55:18: error: request for member 'Mode' in something not a structure or union
+   55 |   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+      |                  ^
+../Src/main.c:55:26: error: 'GPIO_MODE_INPUT' undeclared (first use in this function)
+   55 |   GPIO_InitStruct.Mode = GPIO_MODE_INPUT;
+      |                          ^~~~~~~~~~~~~~~
+../Src/main.c:56:18: error: request for member 'Pull' in something not a structure or union
+   56 |   GPIO_InitStruct.Pull = GPIO_PULLUP;
+      |                  ^
+../Src/main.c:56:26: error: 'GPIO_PULLUP' undeclared (first use in this function)
+   56 |   GPIO_InitStruct.Pull = GPIO_PULLUP;
+      |                          ^~~~~~~~~~~
+../Src/main.c:30:23: error: 'GPIOA' undeclared (first use in this function)
+   30 | #define TM_DIO_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:57:17: note: in expansion of macro 'TM_DIO_PORT'
+   57 |   HAL_GPIO_Init(TM_DIO_PORT, &GPIO_InitStruct);
+      |                 ^~~~~~~~~~~
+../Src/main.c: In function 'CLK_H':
+../Src/main.c:60:26: warning: implicit declaration of function 'HAL_GPIO_WritePin' [-Wimplicit-function-declaration]
+   60 | static void CLK_H(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_SET); }
+      |                          ^~~~~~~~~~~~~~~~~
+../Src/main.c:27:23: error: 'GPIOA' undeclared (first use in this function)
+   27 | #define TM_CLK_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:60:44: note: in expansion of macro 'TM_CLK_PORT'
+   60 | static void CLK_H(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_SET); }
+      |                                            ^~~~~~~~~~~
+../Src/main.c:28:23: error: 'GPIO_PIN_5' undeclared (first use in this function)
+   28 | #define TM_CLK_PIN    GPIO_PIN_5
+      |                       ^~~~~~~~~~
+../Src/main.c:60:57: note: in expansion of macro 'TM_CLK_PIN'
+   60 | static void CLK_H(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_SET); }
+      |                                                         ^~~~~~~~~~
+../Src/main.c:60:69: error: 'GPIO_PIN_SET' undeclared (first use in this function)
+   60 | static void CLK_H(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_SET); }
+      |                                                                     ^~~~~~~~~~~~
+../Src/main.c: In function 'CLK_L':
+../Src/main.c:27:23: error: 'GPIOA' undeclared (first use in this function)
+   27 | #define TM_CLK_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:61:44: note: in expansion of macro 'TM_CLK_PORT'
+   61 | static void CLK_L(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_RESET); }
+      |                                            ^~~~~~~~~~~
+../Src/main.c:28:23: error: 'GPIO_PIN_5' undeclared (first use in this function)
+   28 | #define TM_CLK_PIN    GPIO_PIN_5
+      |                       ^~~~~~~~~~
+../Src/main.c:61:57: note: in expansion of macro 'TM_CLK_PIN'
+   61 | static void CLK_L(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_RESET); }
+      |                                                         ^~~~~~~~~~
+../Src/main.c:61:69: error: 'GPIO_PIN_RESET' undeclared (first use in this function)
+   61 | static void CLK_L(void){ HAL_GPIO_WritePin(TM_CLK_PORT, TM_CLK_PIN, GPIO_PIN_RESET); }
+      |                                                                     ^~~~~~~~~~~~~~
+../Src/main.c: In function 'DIO_H':
+../Src/main.c:30:23: error: 'GPIOA' undeclared (first use in this function)
+   30 | #define TM_DIO_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:63:44: note: in expansion of macro 'TM_DIO_PORT'
+   63 | static void DIO_H(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_SET); } // release (open-drain)
+      |                                            ^~~~~~~~~~~
+../Src/main.c:31:23: error: 'GPIO_PIN_6' undeclared (first use in this function)
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:63:57: note: in expansion of macro 'TM_DIO_PIN'
+   63 | static void DIO_H(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_SET); } // release (open-drain)
+      |                                                         ^~~~~~~~~~
+../Src/main.c:63:69: error: 'GPIO_PIN_SET' undeclared (first use in this function)
+   63 | static void DIO_H(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_SET); } // release (open-drain)
+      |                                                                     ^~~~~~~~~~~~
+../Src/main.c: In function 'DIO_L':
+../Src/main.c:30:23: error: 'GPIOA' undeclared (first use in this function)
+   30 | #define TM_DIO_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:64:44: note: in expansion of macro 'TM_DIO_PORT'
+   64 | static void DIO_L(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_RESET); }
+      |                                            ^~~~~~~~~~~
+../Src/main.c:31:23: error: 'GPIO_PIN_6' undeclared (first use in this function)
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:64:57: note: in expansion of macro 'TM_DIO_PIN'
+   64 | static void DIO_L(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_RESET); }
+      |                                                         ^~~~~~~~~~
+../Src/main.c:64:69: error: 'GPIO_PIN_RESET' undeclared (first use in this function)
+   64 | static void DIO_L(void){ HAL_GPIO_WritePin(TM_DIO_PORT, TM_DIO_PIN, GPIO_PIN_RESET); }
+      |                                                                     ^~~~~~~~~~~~~~
+../Src/main.c: In function 'tm_writeByte':
+../Src/main.c:103:18: warning: implicit declaration of function 'HAL_GPIO_ReadPin' [-Wimplicit-function-declaration]
+  103 |   uint8_t ack = (HAL_GPIO_ReadPin(TM_DIO_PORT, TM_DIO_PIN) == GPIO_PIN_RESET); // 1 = ACK
+      |                  ^~~~~~~~~~~~~~~~
+../Src/main.c:30:23: error: 'GPIOA' undeclared (first use in this function)
+   30 | #define TM_DIO_PORT   GPIOA
+      |                       ^~~~~
+../Src/main.c:103:35: note: in expansion of macro 'TM_DIO_PORT'
+  103 |   uint8_t ack = (HAL_GPIO_ReadPin(TM_DIO_PORT, TM_DIO_PIN) == GPIO_PIN_RESET); // 1 = ACK
+      |                                   ^~~~~~~~~~~
+../Src/main.c:31:23: error: 'GPIO_PIN_6' undeclared (first use in this function)
+   31 | #define TM_DIO_PIN    GPIO_PIN_6
+      |                       ^~~~~~~~~~
+../Src/main.c:103:48: note: in expansion of macro 'TM_DIO_PIN'
+  103 |   uint8_t ack = (HAL_GPIO_ReadPin(TM_DIO_PORT, TM_DIO_PIN) == GPIO_PIN_RESET); // 1 = ACK
+      |                                                ^~~~~~~~~~
+../Src/main.c:103:63: error: 'GPIO_PIN_RESET' undeclared (first use in this function)
+  103 |   uint8_t ack = (HAL_GPIO_ReadPin(TM_DIO_PORT, TM_DIO_PIN) == GPIO_PIN_RESET); // 1 = ACK
+      |                                                               ^~~~~~~~~~~~~~
+../Src/main.c: At top level:
+../Src/main.c:149:13: warning: 'tm_showNumber' defined but not used [-Wunused-function]
+  149 | static void tm_showNumber(int number)
+      |             ^~~~~~~~~~~~~
+../Src/main.c:131:13: warning: 'tm_setBrightness' defined but not used [-Wunused-function]
+  131 | static void tm_setBrightness(uint8_t brightness_0_7, uint8_t on)
+      |             ^~~~~~~~~~~~~~~~
+make: *** [Src/subdir.mk:25: Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+20:57:03 Build Failed. 34 errors, 7 warnings. (took 195ms)
+

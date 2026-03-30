@@ -1,0 +1,22 @@
+14:11:22 **** Incremental Build of configuration Debug for project stm32f030f6p_sest ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32G030xx -c -I../Core/Inc -I../Drivers/STM32G0xx_HAL_Driver/Inc -I../Drivers/STM32G0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32G0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+In file included from ../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g0xx.h:125,
+                 from ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_def.h:29,
+                 from ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal_rcc.h:27,
+                 from ../Core/Inc/stm32g0xx_hal_conf.h:210,
+                 from ../Drivers/STM32G0xx_HAL_Driver/Inc/stm32g0xx_hal.h:29,
+                 from ../Core/Inc/main.h:30,
+                 from ../Core/Src/main.c:20:
+../Core/Src/main.c: In function 'main':
+../Drivers/CMSIS/Device/ST/STM32G0xx/Include/stm32g030xx.h:631:29: error: called object is not a function or function pointer
+  631 | #define GPIOA               ((GPIO_TypeDef *) GPIOA_BASE)
+      |                             ^
+../Core/Src/main.c:100:1: note: in expansion of macro 'GPIOA'
+  100 | GPIOA->BSRR(1U << 3);
+      | ^~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+14:11:22 Build Failed. 2 errors, 0 warnings. (took 306ms)
+

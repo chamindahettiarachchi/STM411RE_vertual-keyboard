@@ -1,0 +1,10 @@
+21:55:57 **** Incremental Build of configuration Debug for project stm130_gd ****
+make -j8 all 
+arm-none-eabi-size  stm130_gd.elf 
+   text	   data	    bss	    dec	    hex	filename
+   4832	     12	   1572	   6416	   1910	stm130_gd.elf
+Finished building: default.size.stdout
+ 
+
+21:55:57 Build Finished. 0 errors, 0 warnings. (took 207ms)
+

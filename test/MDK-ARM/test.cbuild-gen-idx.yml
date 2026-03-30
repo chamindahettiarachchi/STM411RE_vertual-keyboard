@@ -1,0 +1,13 @@
+build-gen-idx:
+  generated-by: uVision version 5.43.1.0
+  generators:
+    - board: 
+      device: STM32F411RETx
+      id: CubeMX
+      output: D:/work_place_st/test/MDK-ARM/STM32CubeMX/test/
+      project-type: single-core
+      cbuild-gens:
+        - cbuild-gen: D:/work_place_st/test/MDK-ARM/test.test.cbuild-gen.yml
+          configuration: .test
+          name: D:/work_place_st/test/MDK-ARM/STM32CubeMX/test/test.cgen.yml
+          project: test

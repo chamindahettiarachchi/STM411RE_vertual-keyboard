@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Flash STM32",
+      "type": "cortex-debug",
+      "request": "launch",
+      "servertype": "stlink",
+      "device": "STM32F411RE",
+      "interface": "swd",
+      "executable": "${workspaceFolder}/build/Release/vs_Blinky.elf",
+      "runToEntryPoint": "main",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

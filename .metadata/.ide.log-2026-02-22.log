@@ -1,0 +1,61 @@
+2026-02-22 07:32:42,204 [INFO] Activator:176 - 
+
+
+2026-02-22 07:32:42,204 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-22 07:32:47,840 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 
+2026-02-22 13:26:02,757 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:02,758 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:02,759 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:53,548 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:53,550 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:53,550 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:58,565 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:58,565 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:26:58,566 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,692 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,693 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,693 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,858 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,860 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:28:02,860 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:53,912 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:53,913 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:53,914 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:54,041 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:54,042 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:30:54,042 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,437 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,437 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,439 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,613 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,614 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:33:39,614 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,450 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,451 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,452 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,575 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,575 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:20,575 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,466 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,468 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,469 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,663 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,664 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:34:56,664 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,379 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,380 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,381 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,551 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,551 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:36:35,552 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:20,989 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:20,989 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:20,990 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:21,122 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:21,123 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 13:37:21,123 [ERROR] ConfigurationRetriever:142 - IOException on connection: sw-center.st.com
+2026-02-22 20:47:20,772 [INFO] Activator:176 - 
+
+
+2026-02-22 20:47:20,774 [INFO] Activator:177 - !SESSION log4j initialized
+2026-02-22 20:47:27,433 [INFO] LogOutputStream:77 - [STDOUT_REDIRECT] 

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;blink_stm32f030kbt6&apos; to &apos;RPM_control_stm32f030kbt6_100%&apos;" description="Rename resource &apos;blink_stm32f030kbt6&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/blink_stm32f030kbt6" name="RPM_control_stm32f030kbt6_100%" stamp="1766313534088" updateReferences="true"/>
+</session>

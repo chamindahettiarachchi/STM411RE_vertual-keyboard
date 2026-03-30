@@ -1,0 +1,5 @@
+load STM32F411RETx
+project name STM32CubeMX
+project toolchain "MDK-ARM V5"
+project path "D:\work_place_st\test\MDK-ARM\STM32CubeMX\test"
+SetCopyLibrary "copy only"

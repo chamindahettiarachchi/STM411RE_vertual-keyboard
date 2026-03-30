@@ -1,0 +1,28 @@
+15:12:58 **** Incremental Build of configuration Debug for project lcd_example ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/liquidcrystal_i2c.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F030x6 -c -I../Core/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/liquidcrystal_i2c.d" -MT"Core/Src/liquidcrystal_i2c.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/liquidcrystal_i2c.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F030x6 -c -I../Core/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc -I../Drivers/STM32F0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/liquidcrystal_i2c.c: In function 'DelayInit':
+../Core/Src/liquidcrystal_i2c.c:274:3: error: 'CoreDebug' undeclared (first use in this function)
+  274 |   CoreDebug->DEMCR &= ~CoreDebug_DEMCR_TRCENA_Msk;
+      |   ^~~~~~~~~
+../Core/Src/liquidcrystal_i2c.c:274:3: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/liquidcrystal_i2c.c:274:24: error: 'CoreDebug_DEMCR_TRCENA_Msk' undeclared (first use in this function)
+  274 |   CoreDebug->DEMCR &= ~CoreDebug_DEMCR_TRCENA_Msk;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/liquidcrystal_i2c.c:277:3: error: 'DWT' undeclared (first use in this function)
+  277 |   DWT->CTRL &= ~DWT_CTRL_CYCCNTENA_Msk; //~0x00000001;
+      |   ^~~
+../Core/Src/liquidcrystal_i2c.c:277:17: error: 'DWT_CTRL_CYCCNTENA_Msk' undeclared (first use in this function)
+  277 |   DWT->CTRL &= ~DWT_CTRL_CYCCNTENA_Msk; //~0x00000001;
+      |                 ^~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/liquidcrystal_i2c.c: In function 'DelayUS':
+../Core/Src/liquidcrystal_i2c.c:290:20: error: 'DWT' undeclared (first use in this function)
+  290 |   uint32_t start = DWT->CYCCNT;
+      |                    ^~~
+make: *** [Core/Src/subdir.mk:37: Core/Src/liquidcrystal_i2c.o] Error 1
+make: *** Waiting for unfinished jobs....
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+
+15:12:58 Build Failed. 7 errors, 0 warnings. (took 374ms)
+

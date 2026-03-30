@@ -1,0 +1,10 @@
+14:11:20 **** Incremental Build of configuration Debug for project bitmap_stm32f030k6t6 ****
+make -j8 all 
+arm-none-eabi-size  bitmap_stm32f030k6t6.elf 
+   text	   data	    bss	    dec	    hex	filename
+   5632	     12	   1572	   7216	   1c30	bitmap_stm32f030k6t6.elf
+Finished building: default.size.stdout
+ 
+
+14:11:20 Build Finished. 0 errors, 0 warnings. (took 211ms)
+
